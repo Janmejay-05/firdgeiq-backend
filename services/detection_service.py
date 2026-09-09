@@ -16,7 +16,7 @@ from ultralytics import YOLO
 import base64
 from datetime import datetime
 from collections import defaultdict
-from backend.config import DETECTOR_PATH, CLASSIFIER_PATH, YOLO_NAMES, CLASSIFIABLE_FRUITS, SHELF_LIFE
+from config import DETECTOR_PATH, CLASSIFIER_PATH, YOLO_NAMES, CLASSIFIABLE_FRUITS, SHELF_LIFE
 
 # Preprocessing for the classification model
 PREPROCESS = transforms.Compose([

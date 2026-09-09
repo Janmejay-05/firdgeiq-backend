@@ -7,7 +7,7 @@ database handle and ``seed_default_items()`` for first-run population.
 
 from pymongo import MongoClient
 from pymongo.database import Database
-from backend.config import MONGO_URI, DB_NAME, DEFAULT_ITEMS
+from config import MONGO_URI, DB_NAME, DEFAULT_ITEMS
 
 # ── Module-level singleton ────────────────────────────────────────────────────
 _client: MongoClient | None = None

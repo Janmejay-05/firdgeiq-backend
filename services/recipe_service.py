@@ -9,8 +9,8 @@ for offline testing and robustness.
 import os
 import json
 import google.generativeai as genai
-from backend.config import GEMINI_API_KEY
-from backend.database import get_db
+from config import GEMINI_API_KEY
+from database import get_db
 
 # Mock Recipes for common requests to ensure seamless offline demo
 MOCK_RECIPES = {

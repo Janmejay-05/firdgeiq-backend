@@ -13,11 +13,11 @@ from typing import List
 from fastapi import APIRouter, File, UploadFile, HTTPException, BackgroundTasks
 from pydantic import BaseModel
 
-from backend.database import get_db
-from backend.config import DEFAULT_ITEMS
-from backend.services.detection_service import detection_service
-from backend.services.scraper_service import scraper_service
-from backend.services.recipe_service import recipe_service
+from database import get_db
+from config import DEFAULT_ITEMS
+from services.detection_service import detection_service
+from services.scraper_service import scraper_service
+from services.recipe_service import recipe_service
 
 router = APIRouter(prefix="/api/food", tags=["Food"])
 

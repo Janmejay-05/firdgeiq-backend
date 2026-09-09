@@ -13,10 +13,10 @@ from typing import List, Dict, Any
 
 from fuzzywuzzy import fuzz
 
-from backend.scrapers.blinkit_scraper import search_blinkit
-from backend.scrapers.dmart_scraper import search_dmart
-from backend.scrapers.jiomart_scraper import search_jiomart
-from backend.scrapers.instamart_scraper import search_instamart
+from scrapers.blinkit_scraper import search_blinkit
+from scrapers.dmart_scraper import search_dmart
+from scrapers.jiomart_scraper import search_jiomart
+from scrapers.instamart_scraper import search_instamart
 
 
 # ─────────────────────────────────────────────────

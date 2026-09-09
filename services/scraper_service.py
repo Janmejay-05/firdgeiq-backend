@@ -8,8 +8,8 @@ are blocked by bot detection, or if Chromium is unavailable.
 
 import asyncio
 from datetime import datetime
-from backend.database import get_db
-from backend.scrapers.search_all import search_all
+from database import get_db
+from scrapers.search_all import search_all
 
 # Pre-defined mock data for rapid fallback or to augment results
 MOCK_PRODUCTS = {

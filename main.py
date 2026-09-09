@@ -16,10 +16,10 @@ from fastapi.middleware.cors import CORSMiddleware
 if sys.platform == 'win32':
     asyncio.set_event_loop_policy(asyncio.WindowsProactorEventLoopPolicy())
 
-from backend.database import get_db, seed_default_items
-from backend.services.detection_service import detection_service
-from backend.routers.food import router as food_router
-from backend.routers.regression_router import router as regression_router
+from database import get_db, seed_default_items
+from services.detection_service import detection_service
+from routers.food import router as food_router
+from routers.regression_router import router as regression_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):

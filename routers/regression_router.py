@@ -14,7 +14,7 @@ from fastapi import APIRouter, UploadFile, File, HTTPException
 from pydantic import BaseModel
 from typing import Dict, Any
 
-from backend.regression.automl import (
+from regression.automl import (
     clean_and_parse_dataset,
     perform_eda,
     run_automl_training,
